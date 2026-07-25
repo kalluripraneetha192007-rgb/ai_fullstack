@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume & Job Matching Platform",
+  "description": "Production-ready backend and interactive UI for AI resume parsing, job description analysis, ATS scoring, skill gap analysis, and career recommendations powered by Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

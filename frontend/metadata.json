@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume & Job Matching Platform",
+  "description": "Analyze resumes, compare with job descriptions, discover skill gaps, and improve your chances with AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
